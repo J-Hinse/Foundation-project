@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Instellingen</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/foundation-sites@6.7.5/dist/css/foundation.min.css">
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <ul class="menu">
+                <li> <a class="menu-text" href="index.html">Dashboard</a></li>
+                <li><a href="karel.html">Karel Bekijken</a></li>
+                <li><a href="rapportages.html">Rapportages</a></li>
+                <li><a href="instellingen.html">Instellingen</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="grid-container">
+        <h4>Instellingen</h4>
+        <form>
+            <fieldset class="fieldset">
+                <legend>Profiel</legend>
+                <label>Gebruikersnaam
+                    <input type="text" placeholder="Your username">
+                </label>
+                <label>Email
+                    <input type="email" placeholder="you@example.com">
+                </label>
+                <label>Wachtwoord
+                    <input type="password" placeholder="New password">
+                </label>
+            </fieldset>
+
+            <fieldset class="fieldset">
+                <legend>Voorkeuren</legend>
+                <label>
+                    <input type="checkbox">
+                    Donker Modus
+                </label>
+                <label>
+                    <input type="checkbox">
+                    Zet automatisch springen aan
+                </label>
+                <label>
+                    <input type="checkbox">
+                    Laat Tooltips zien
+                </label>
+            </fieldset>
+
+            <fieldset class="fieldset">
+                <legend>Notificaties</legend>
+                <label>
+                    <input type="checkbox" checked>
+                    Email Alerts
+                </label>
+                <label>
+                    <input type="checkbox">
+                    SMS Notificaties
+                </label>
+                <label>
+                    <input type="checkbox">
+                    Wekelijkse update
+                </label>
+            </fieldset>
+
+            <button type="submit" class="button success">Sla op</button>
+        </form>
+    </div>
+
+    <footer class="grid-container">
+        <div class="grid-x">
+            <div class="cell text-center">
+                <hr>
+                <p>&copy; 2025 Dashboard BV.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Foundation JS -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/foundation-sites@6.7.5/dist/js/foundation.min.js"></script>
+    <script>
+        $(document).foundation();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Rapportages</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/foundation-sites@6.7.5/dist/css/foundation.min.css">
+</head>
+
+<body>
+
+        <div class="top-bar">
+        <div class="top-bar-left">
+            <ul class="menu">
+                <li> <a class="menu-text" href="index.html">Dashboard</a></li>
+                <li><a href="karel.html">Karel Bekijken</a></li>
+                <li><a href="rapportages.html">Rapportages</a></li>
+                <li><a href="instellingen.html">Instellingen</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="grid-container">
+        <div class="grid-x grid-margin-x text-center">
+            <div class="cell medium-4">
+                <div class="callout primary">
+                    <h5>Maandelijkse Rapportages</h5>
+                    <p>12 gevonden</p>
+                </div>
+            </div>
+            <div class="cell medium-4">
+                <div class="callout success">
+                    <h5>Reviews in afwachting</h5>
+                    <p>5 in afwachting</p>
+                </div>
+            </div>
+            <div class="cell medium-4">
+                <div class="callout alert">
+                    <h5>Gearchiveerde rapportages</h5>
+                    <p>34 bewaard</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid-container">
+        <h4>Filter rapportages</h4>
+        <form>
+            <div class="grid-x grid-margin-x">
+                <div class="cell medium-4">
+                    <label>rapportage Type
+                        <select>
+                            <option value="">Alle</option>
+                            <option value="monthly">Maandelijks</option>
+                            <option value="audit">Gecontroleerd</option>
+                            <option value="incident">Incident</option>
+                        </select>
+                    </label>
+                </div>
+                <div class="cell medium-4">
+                    <label>Maximale datum
+                        <input type="date">
+                    </label>
+                </div>
+                <div class="cell medium-4">
+                    <label>&nbsp;
+                        <button type="submit" class="button">Voeg Filter toe</button>
+                    </label>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class="grid-container">
+        <h4>Recente rapportages</h4>
+        <table class="hover">
+            <thead>
+                <tr>
+                    <th>Tijd</th>
+                    <th>Type</th>
+                    <th>Descriptie</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2025-11-01</td>
+                    <td>Maandelijks</td>
+                    <td>Oktober festival foutmelding</td>
+                    <td>Geaccepteerd</td>
+                </tr>
+                <tr>
+                    <td>2025-11-05</td>
+                    <td>Incident</td>
+                    <td>Server gestopt</td>
+                    <td>In afwachting</td>
+                </tr>
+                <tr>
+                    <td>2025-11-10</td>
+                    <td>Controle</td>
+                    <td>Security alert op Q4</td>
+                    <td>Gearchiveerd</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer class="grid-container">
+        <div class="grid-x">
+            <div class="cell text-center">
+                <hr>
+                <p>&copy; 2025 Dashboard BV.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/foundation-sites@6.7.5/dist/js/foundation.min.js"></script>
+    <script>
+        $(document).foundation();
+    </script>
+</body>
+
+</html>
